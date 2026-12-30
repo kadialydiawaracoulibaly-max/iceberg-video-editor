@@ -1,0 +1,13 @@
+{
+  "name": "iceberg-video-editor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Moteur de montage automatique pour vidéos documentaires verticales",
+  "scripts": {
+    "start": "node src/index.js",
+    "render": "node src/index.js"
+  },
+  "dependencies": {
+    "fluent-ffmpeg": "^2.1.3"
+  }
+}
